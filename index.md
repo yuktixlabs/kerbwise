@@ -14,4 +14,4 @@ Kerbwise is a browser extension that checks web pages for accessibility problems
 
 **Permissions.** `activeTab`, `scripting` and optional site access let it test the pages you choose; `storage` and `unlimitedStorage` keep your projects; `sidePanel` shows the interface; `alarms` and `notifications` power re-audit reminders; access to the licence provider's API validates your key.
 
-**Contact.** Open an issue at https://yuktixlabs.github.io/kerbwise/ or use the support contact on the Kerbwise Chrome Web Store page.
+**Contact.** Open an issue at https://github.com/yuktixlabs/kerbwise/issues or email yuktixlabs@gmail.com.
