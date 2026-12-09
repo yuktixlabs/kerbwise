@@ -43,4 +43,5 @@ If this policy changes, we will update this page and the date above.
 
 ## Contact
 Yuktix Labs, Mandya, Karnataka, India
-[your support email]
+yuktixlabs@gmail.com
+ceo@yuktix.in
